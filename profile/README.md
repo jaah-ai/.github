@@ -17,7 +17,7 @@ under your own account.
 ### The slop still has to pass your tests.
 
 - **Site:** [jaah.ai](https://jaah.ai/?utm_source=github&utm_medium=social&utm_campaign=profile)
-- **Start here:** [Getting started](https://jaah.ai/getting-started?utm_source=github&utm_medium=social&utm_campaign=profile) · [Tutorials](https://jaah.ai/tutorials?utm_source=github&utm_medium=social&utm_campaign=profile) · [Blog](https://jaah.ai/blog?utm_source=github&utm_medium=social&utm_campaign=profile)
-- **Early access:** [join the waitlist](https://jaah.ai/waitlist?utm_source=github&utm_medium=social&utm_campaign=profile)
+- **Start here:** [Getting started](https://docs.jaah.ai/get-started?utm_source=github&utm_medium=social&utm_campaign=profile) · [Tutorials](https://docs.jaah.ai/tutorials?utm_source=github&utm_medium=social&utm_campaign=profile) · [Blog](https://jaah.ai/blog?utm_source=github&utm_medium=social&utm_campaign=profile)
+- **Start free:** [sign up](https://app.jaah.ai/signup?utm_source=github&utm_medium=social&utm_campaign=profile)
 
 <sub>Jaah. It is just another harness. That is the whole pitch.</sub>
